@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sayali Alat | Web Developer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* Navbar */
+    header {
+      background: #0d1b2a;
+      padding: 15px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 24px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00b4d8;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 80px 40px;
+      background: linear-gradient(135deg, #00b4d8, #0077b6);
+      color: white;
+      min-height: 90vh;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text span {
+      color: #ffdd00;
+    }
+
+    .hero-text h3 {
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    .hero-text p {
+      max-width: 400px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: #ffdd00;
+      color: #000;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+    }
+
+    /* Hero Image */
+    .hero-img img {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      border: 5px solid white;
+      object-fit: cover;
+      box-shadow: 0 0 25px rgba(255,255,255,0.4);
+      transition: 0.3s;
+    }
+
+    .hero-img img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Sections */
+    section {
+      padding: 70px 40px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #0d1b2a;
+    }
+
+    /* About */
+    .about p {
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 40px;
+      font-size: 18px;
+    }
+
+    .about-cards {
+      display: flex;
+      gap: 25px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      width: 250px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* Skills */
+    .skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .skills-container span {
+      background: #0077b6;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+
+    /* Projects */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .project-card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: scale(1.05);
+    }
+
+    /* Contact */
+    .contact p {
+      font-size: 18px;
+      margin: 8px 0;
+    }
+
+    /* Footer */
+    footer {
+      background: #0d1b2a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h2 class="logo">Sayali</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Hello, I'm <span>Sayali Alat</span></h1>
+      <h3>Web Developer & UI Designer</h3>
+      <p>I build responsive, user-friendly websites and web applications.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+    <div class="hero-img">
+      <!-- IMPORTANT: Put your image in same folder and name it profile.jpg -->
+      <img src="C:\Users\alats\Downloads\sayaliimg.jpeg" width="500" height="500"="Profile Photo">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate web developer with strong interest in building modern,
+      responsive, and interactive websites. I enjoy solving real-world problems
+      using technology and continuously improving my skills.
+    </p>
+
+    <div class="about-cards">
+      <div class="card">
+        <h3>🎓 Education</h3>
+        <p>Bachelor's in Electronics and Computer Science / IT</p>
+      </div>
+      <div class="card">
+        <h3>💼 Experience</h3>
+        <p>Web Development Intern with hands-on project experience</p>
+      </div>
+      <div class="card">
+        <h3>🚀 Interests</h3>
+        <p>Web Apps, UI/UX Design, AI Projects, Sustainable Technology</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <span>HTML</span>
+      <span>CSS</span>
+       <span>C</span>
+      <span>JavaScript</span>
+      <span>Python</span>
+      <span>java</span>
+      <span>React</span>
+      <span>Git & GitHub</span>
+      <span>SQL</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Eco Coach Chatbot 🌱</h3>
+        <p>AI-powered chatbot promoting sustainable lifestyle habits.</p>
+      </div>
+      <div class="project-card">
+        <h3>Weather App ☁️</h3>
+        <p>Real-time weather application using API integration.</p>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Website 💻</h3>
+        <p>Personal portfolio website built using HTML, CSS, and JavaScript.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="alatsayali272@gmail.com">alatsayali272@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/sayali-alat-167549330?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">linkedin.com</a></p>
+    <p>GitHub: <a href="https://github.com/">github.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Sayali Alat | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll("a[href^='#']").forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
